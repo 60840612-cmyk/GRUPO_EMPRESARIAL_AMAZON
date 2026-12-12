@@ -51,11 +51,9 @@ El sistema contempla tres roles de acceso:
 
 | Rol | Usuario | Contraseña |
 |---|---|---|
-| Gerente | admin@gmail.com | Configurada de forma segura |
-| Secretario | secretaria@gmail.com | Configurada de forma segura |
-| Técnico | tecnico@gmail.com | Configurada de forma segura |
-
-**Nota:** Las contraseñas no se publican en este repositorio. Las credenciales de demostración deben proporcionarse de manera privada y utilizar contraseñas ficticias.
+| Gerente | admin@gmail.com | 123456 |
+| Secretario | secretaria@gmail.com | 123456789 |
+| Técnico | tecnico@gmail.com | 123456789 |
 
 ## Requisitos para la instalación
 
