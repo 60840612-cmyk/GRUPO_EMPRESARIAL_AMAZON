@@ -1,0 +1,266 @@
+/* Paleta oficial AMASON SAC: Azul Petróleo (#0F4C5C), Rojo (#C81E2B) y Blanco (#FFFFFF) */
+
+:root {
+    --amason-petrol: #0f4c5c;
+    --amason-petrol-dark: #093642;
+    --amason-petrol-soft: #e6f0f3;
+    --amason-red: #c81e2b;
+    --amason-red-dark: #a31621;
+    --amason-white: #ffffff;
+    --amason-bg: #f4f7f9;
+    --bs-primary: #0f4c5c;
+    --bs-primary-rgb: 15, 76, 92;
+    --bs-danger: #c81e2b;
+    --bs-danger-rgb: 200, 30, 43;
+}
+
+body.amason-body,
+.amason-content-wrapper {
+    background-color: var(--amason-bg) !important;
+}
+
+/* Topbar blanco con línea acento roja */
+.amason-topnav.app-header {
+    background-color: var(--amason-white) !important;
+    border-bottom: 3px solid var(--amason-red) !important;
+}
+
+.amason-topnav .nav-link,
+.amason-topnav .btn {
+    color: var(--amason-petrol) !important;
+}
+
+.amason-topnav .nav-link:hover {
+    color: var(--amason-red) !important;
+}
+
+/* Sidebar azul petróleo con ítem activo rojo y texto blanco */
+.amason-sidebar.app-sidebar {
+    background: linear-gradient(180deg, var(--amason-petrol) 0%, var(--amason-petrol-dark) 100%) !important;
+    color: var(--amason-white) !important;
+}
+
+.amason-sidebar .sidebar-brand {
+    background-color: var(--amason-petrol-dark) !important;
+    border-bottom: 2px solid var(--amason-red) !important;
+}
+
+.amason-sidebar .brand-text {
+    color: var(--amason-white) !important;
+}
+
+.amason-sidebar .form-control {
+    background-color: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.25);
+    color: var(--amason-white);
+}
+
+.amason-sidebar .form-control::placeholder {
+    color: rgba(255, 255, 255, 0.72);
+}
+
+.amason-sidebar .btn-sidebar {
+    background-color: var(--amason-red);
+    border-color: var(--amason-red);
+    color: var(--amason-white);
+}
+
+.amason-sidebar .sidebar-wrapper .nav-link.active,
+.amason-sidebar .sidebar-wrapper .sidebar-menu > .nav-item > .nav-link.active {
+    background-color: var(--amason-red) !important;
+    color: var(--amason-white) !important;
+    font-weight: 600;
+}
+
+.amason-sidebar .sidebar-wrapper .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.12) !important;
+    color: var(--amason-white) !important;
+}
+
+/* Botones principales y acentos */
+.btn-primary,
+.btn-amason-petrol {
+    background-color: var(--amason-petrol) !important;
+    border-color: var(--amason-petrol) !important;
+    color: var(--amason-white) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-amason-petrol:hover {
+    background-color: var(--amason-petrol-dark) !important;
+    border-color: var(--amason-petrol-dark) !important;
+    color: var(--amason-white) !important;
+}
+
+.btn-outline-primary {
+    color: var(--amason-petrol) !important;
+    border-color: var(--amason-petrol) !important;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--amason-petrol) !important;
+    color: var(--amason-white) !important;
+}
+
+.btn-danger,
+.btn-amason-red {
+    background-color: var(--amason-red) !important;
+    border-color: var(--amason-red) !important;
+    color: var(--amason-white) !important;
+}
+
+.btn-danger:hover,
+.btn-danger:focus,
+.btn-amason-red:hover {
+    background-color: var(--amason-red-dark) !important;
+    border-color: var(--amason-red-dark) !important;
+    color: var(--amason-white) !important;
+}
+
+.btn-outline-danger {
+    color: var(--amason-red) !important;
+    border-color: var(--amason-red) !important;
+}
+
+.btn-outline-danger:hover {
+    background-color: var(--amason-red) !important;
+    color: var(--amason-white) !important;
+}
+
+/* Cards blancas y utilidades AMASON */
+.card {
+    background-color: var(--amason-white);
+    border-color: #dce6ea;
+}
+
+.card-outline.card-primary {
+    border-top: 3px solid var(--amason-petrol) !important;
+}
+
+.card-outline.card-danger {
+    border-top: 3px solid var(--amason-red) !important;
+}
+
+.bg-amason-petrol {
+    background-color: var(--amason-petrol) !important;
+    color: var(--amason-white) !important;
+}
+
+.bg-amason-red {
+    background-color: var(--amason-red) !important;
+    color: var(--amason-white) !important;
+}
+
+.bg-amason-white-petrol {
+    background-color: var(--amason-white) !important;
+    color: var(--amason-petrol) !important;
+    border-left: 5px solid var(--amason-petrol) !important;
+}
+
+.bg-amason-white-red {
+    background-color: var(--amason-white) !important;
+    color: var(--amason-petrol-dark) !important;
+    border-left: 5px solid var(--amason-red) !important;
+}
+
+.text-amason-petrol {
+    color: var(--amason-petrol) !important;
+}
+
+.text-amason-red {
+    color: var(--amason-red) !important;
+}
+
+.badge-amason-petrol {
+    background-color: var(--amason-petrol) !important;
+    color: var(--amason-white) !important;
+}
+
+.badge-amason-red {
+    background-color: var(--amason-red) !important;
+    color: var(--amason-white) !important;
+}
+
+.amason-kpi-card {
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    border-radius: 0.65rem;
+}
+
+.amason-kpi-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0.5rem 1rem rgba(15, 76, 92, 0.15);
+}
+
+.amason-table thead th {
+    background-color: var(--amason-petrol) !important;
+    color: var(--amason-white) !important;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    white-space: nowrap;
+}
+
+.amason-badge-role {
+    font-weight: 500;
+    letter-spacing: 0.01em;
+}
+
+.amason-footer {
+    border-top: 1px solid #dce6ea !important;
+    color: var(--amason-petrol-dark);
+}
+
+/* Pantalla Login: Azul petróleo, blanco y rojo */
+.login-page {
+    background: linear-gradient(135deg, var(--amason-petrol-dark) 0%, var(--amason-petrol) 65%, #166579 100%) !important;
+}
+
+.login-logo a {
+    color: var(--amason-white) !important;
+    text-decoration: none;
+}
+
+.login-box .card {
+    background-color: var(--amason-white) !important;
+    border-top: 4px solid var(--amason-red) !important;
+    border-radius: 0.75rem;
+    box-shadow: 0 1rem 2.5rem rgba(9, 54, 66, 0.45);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--amason-petrol);
+    box-shadow: 0 0 0 0.2rem rgba(15, 76, 92, 0.2);
+}
+
+.form-check-input:checked {
+    background-color: var(--amason-petrol);
+    border-color: var(--amason-petrol);
+}
+
+.page-item.active .page-link {
+    background-color: var(--amason-petrol) !important;
+    border-color: var(--amason-petrol) !important;
+    color: var(--amason-white) !important;
+}
+
+.page-link {
+    color: var(--amason-petrol);
+}
+
+@media print {
+    .app-header,
+    .app-sidebar,
+    .app-footer,
+    .no-print {
+        display: none !important;
+    }
+
+    .app-main,
+    .app-content-header,
+    .app-content {
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+}
